@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding:0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#Modal {
+    background-color: rgb(231, 231, 231);
+    box-shadow: 1px 1px 10px rgb(78, 73, 78);
+    display: none;
+    padding: 20px;
+    width: 250px;
+    height: auto;
+
+}
+#closeDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#closeModal{
+    border: none;
+    padding: 9px;
+    background-color: indianred;
+    color:white;
+    border-radius: 6px;
+    box-shadow: 1px 1px 3px 1px rgb(78, 73, 78);  
+}
+#closeModal:hover{
+    background-color: rgb(195, 145, 145);
+    cursor: pointer;
+}
+h5{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color:brown;
+    font-weight: 100;
+    text-align: center;
+}
+p{
+    text-align: center;
+    text-shadow: 1px 1px rgb(204, 199, 199);
+    font-family:cursive;
+}
+#openModal{
+    border: none;
+    padding: 9px;
+    background-color: rgb(92, 205, 149);
+    color:white;
+    border-radius: 6px;
+    box-shadow: 1px 1px 3px 1px rgb(78, 73, 78); 
+}
+#openModal:hover{
+    background-color: rgba(69, 114, 90, 0.796);
+    cursor: pointer;
+}
+.ornek{
+    background-color: rgb(6, 6, 5);
+}
